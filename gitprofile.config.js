@@ -24,8 +24,8 @@ const config = {
     //stackoverflow: '', // example: '1/jeff-atwood'
     //skype: '',
     //telegram: '',
-    website: 'https://irgendwasmitfelix.github.io',
-    //phone: '',
+    //website: 'https://irgendwasmitfelix.github.io',
+    phone: '+491758316710',
     email: 'f.helleckes@proton.me',
   },
   resume: {
@@ -35,7 +35,6 @@ const config = {
     'Playwright',
     'Webdriver.io',
     'Selenium/Appium',
-    'Cypress.io',
     'locust.io',
     'SAP 4S/Hana TestautomatisierungsTool',
     'Postman',
@@ -49,7 +48,7 @@ const config = {
       company: 'Bike24',
       position: 'QA-Engineer',
       from: 'Nov 2023',
-      to: 'now',
+      to: 'Okt 2025',
       companyLink: 'https://www.bike24.de/',
     },
     {
