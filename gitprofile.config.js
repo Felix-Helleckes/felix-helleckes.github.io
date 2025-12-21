@@ -24,13 +24,12 @@ const config = {
     //stackoverflow: '', // example: '1/jeff-atwood'
     //skype: '',
     //telegram: '',
-    website: 'irgendwasmitfelix.github.io',
+    website: 'https://irgendwasmitfelix.github.io',
     //phone: '',
     email: 'f.helleckes@proton.me',
   },
   resume: {
-    fileUrl:
-      'https://drive.google.com/file/d/1lgacTN0f1dQsYgJG96Lg2RB_BlD5dllz/view?usp=sharing', // Empty fileUrl will hide the `Download Resume` button.
+    fileUrl: '', // Empty fileUrl will hide the `Download Resume` button.
   },
   skills: [
     'Playwright',
