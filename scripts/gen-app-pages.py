@@ -234,6 +234,33 @@ def app_page(a):
     return "\n".join(out)
 
 
+SAME_AS = [
+    "https://www.linkedin.com/in/felix-helleckes/",
+    "https://github.com/Felix-Helleckes",
+    "https://stackoverflow.com/users/15774380/felix-helleckes",
+    "https://medium.com/@felix-helleckes",
+    "https://dev.to/felix-helleckes",
+    "https://hashnode.com/@felixhelleckes",
+    "https://peerlist.io/felixhelleckes",
+    "https://www.indiehackers.com/FelixausKoeln",
+    "https://www.producthunt.com/@felix_helleckes",
+    "https://felix-helleckes.itch.io",
+    "https://alternativeto.net/user/felix-helleckes/",
+    "https://www.crunchbase.com/person/felix-helleckes",
+    "https://www.curseforge.com/members/felix_helleckes/projects",
+    "https://buymeacoffee.com/felixhelleckes",
+    "https://www.behance.net/felixhelleckes",
+    "https://about.me/felixhelleckes",
+    "https://www.pinterest.com/felixhelleckes/",
+    "https://www.youtube.com/@TheEfficientDev",
+    "https://apps.apple.com/de/developer/felix-helleckes/id6786716900",
+    "https://play.google.com/store/apps/developer?id=Felix+Helleckes",
+    "https://www.xing.com/profile/Felix_Helleckes"
+]
+
+FIND_ME = '<h2>Find me</h2><ul><li><a href="https://github.com/Felix-Helleckes" rel="me">GitHub</a></li><li><a href="https://www.linkedin.com/in/felix-helleckes/" rel="me">LinkedIn</a></li><li><a href="https://about.me/felixhelleckes" rel="me">about.me</a></li><li><a href="https://apps.apple.com/de/developer/felix-helleckes/id6786716900" rel="me">App Store developer page</a></li><li><a href="https://play.google.com/store/apps/developer?id=Felix+Helleckes" rel="me">Google Play developer page</a></li><li><a href="https://www.youtube.com/@TheEfficientDev" rel="me">YouTube: Felix Helleckes · The Efficient Dev</a></li><li>Writing: <a href="https://dev.to/felix-helleckes" rel="me">dev.to</a> · <a href="https://hashnode.com/@felixhelleckes" rel="me">Hashnode</a> · <a href="https://medium.com/@felix-helleckes" rel="me">Medium</a> · <a href="https://stackoverflow.com/users/15774380/felix-helleckes" rel="me">Stack Overflow</a></li><li>Indie maker: <a href="https://www.indiehackers.com/FelixausKoeln" rel="me">Indie Hackers</a> · <a href="https://www.producthunt.com/@felix_helleckes" rel="me">Product Hunt</a> · <a href="https://peerlist.io/felixhelleckes" rel="me">Peerlist</a> · <a href="https://felix-helleckes.itch.io" rel="me">itch.io</a> · <a href="https://alternativeto.net/user/felix-helleckes/" rel="me">AlternativeTo</a> · <a href="https://www.crunchbase.com/person/felix-helleckes" rel="me">Crunchbase</a></li><li>Design &amp; screenshots: <a href="https://www.behance.net/felixhelleckes" rel="me">Behance</a> · <a href="https://www.pinterest.com/felixhelleckes/" rel="me">Pinterest</a></li><li>WoW addons: <a href="https://www.curseforge.com/members/felix_helleckes/projects" rel="me">CurseForge</a></li><li>Support: <a href="https://buymeacoffee.com/felixhelleckes" rel="me">Buy Me a Coffee</a></li></ul>'
+
+
 def about_page():
     url = BASE + "/about/"
     title = "About Felix Helleckes – Indie App Developer & Senior QA Engineer from Cologne"
@@ -244,12 +271,7 @@ def about_page():
         "image": BASE + AVATAR, "jobTitle": ["Indie App Developer", "Senior QA Engineer"],
         "homeLocation": {"@type": "Place", "name": "Cologne, Germany"},
         "knowsAbout": ["Flutter", "Mobile apps", "Test automation", "Playwright", "Quality assurance", "Electron"],
-        "sameAs": ["https://github.com/Felix-Helleckes", "https://www.linkedin.com/in/felix-helleckes/",
-                   "https://apps.apple.com/de/developer/felix-helleckes/id6786716900",
-                   "https://play.google.com/store/apps/developer?id=Felix+Helleckes",
-                   "https://dev.to/felix-helleckes", "https://www.producthunt.com/@felix_helleckes",
-                   "https://felix-helleckes.itch.io", "https://alternativeto.net/user/felix-helleckes/",
-                   "https://www.youtube.com/@TheEfficientDev", "https://www.crunchbase.com/person/felix-helleckes"]}}
+        "sameAs": SAME_AS}}
     out = [head(title, desc, url, BASE + AVATAR, ld)]
     out.append('<p class="crumbs"><a href="/">Felix Helleckes</a> › About</p>')
     out.append(f'<header class="app"><img src="{AVATAR}" alt="Felix Helleckes" width="84" height="84" style="border-radius:50%">'
@@ -260,14 +282,7 @@ def about_page():
                "a retro desktop messenger and an LED world clock. I build mobile apps with Flutter and desktop apps with Electron.</p>")
     out.append("<h2>My apps</h2><div class=\"more\">" + "".join(
         f'<a href="/apps/{o["slug"]}/"><img src="{o["icon"]}" alt="" width="40" height="40"><span>{e(o["name"])}</span></a>' for o in APPS) + "</div>")
-    out.append("<h2>Find me</h2><ul>"
-               '<li><a href="https://github.com/Felix-Helleckes" rel="me">GitHub</a></li>'
-               '<li><a href="https://www.linkedin.com/in/felix-helleckes/" rel="me">LinkedIn</a></li>'
-               '<li><a href="https://apps.apple.com/de/developer/felix-helleckes/id6786716900" rel="me">App Store developer page</a></li>'
-               '<li><a href="https://play.google.com/store/apps/developer?id=Felix+Helleckes" rel="me">Google Play developer page</a></li>'
-               '<li><a href="https://www.youtube.com/@TheEfficientDev" rel="me">YouTube: Felix Helleckes · The Efficient Dev</a></li>'
-               '<li><a href="https://dev.to/felix-helleckes" rel="me">dev.to</a> · <a href="https://www.producthunt.com/@felix_helleckes" rel="me">Product Hunt</a> · '
-               '<a href="https://felix-helleckes.itch.io" rel="me">itch.io</a> · <a href="https://www.crunchbase.com/person/felix-helleckes" rel="me">Crunchbase</a></li></ul>')
+    out.append(FIND_ME)
     out.append(FOOT + "</div></body></html>")
     return "\n".join(out)
 
