@@ -63,13 +63,6 @@ const config = {
           imageUrl: '/projects/worldclocklive.png',
           link: 'https://worldclocklive.pages.dev/',
         },
-        {
-          title: 'ClipCite — Source Credits for Videos',
-          description:
-            'A desktop app for reaction, commentary and explainer creators: paste the link to the original and ClipCite fills in creator, title, platform and date, then burns a complete source credit into your video in your own style and exports an MP4. Electron for Windows, macOS and Linux; free version with 3 exports, full version as a one-time purchase.',
-          imageUrl: '/projects/clipcite.png',
-          link: 'https://clipcite-cpq.pages.dev/en/',
-        },
       ],
     },
     wow: {
@@ -204,7 +197,7 @@ const config = {
   },
   seo: {
     title: 'Felix Helleckes – Indie App Developer & QA Engineer (Cologne)',
-    description: 'Felix Helleckes — indie app developer and senior QA automation engineer from Cologne. Apps: Clickwheel, Project P.E.T., Dash & Slash, Moto-Log, World Clock Live, Retrogram, ClipCite. World of Warcraft addons on CurseForge. Playwright, WebdriverIO, CI/CD.',
+    description: 'Felix Helleckes — indie app developer and senior QA automation engineer from Cologne. Apps: Clickwheel, Project P.E.T., Dash & Slash, Moto-Log, World Clock Live, Retrogram. World of Warcraft addons on CurseForge. Playwright, WebdriverIO, CI/CD.',
     imageURL: 'https://felix-helleckes.github.io/felix-helleckes.jpg',
   },
   social: {
