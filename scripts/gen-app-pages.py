@@ -189,7 +189,9 @@ AVATAR = "/felix-helleckes.jpg"
 # search engines find them).
 GUIDES = {
     "clickwheel": [("Turn your phone into an MP3 player (no subscription)", "https://clickwheel-app.pages.dev/phone-as-mp3-player"),
-                   ("Handy als MP3-Player nutzen (Deutsch)", "https://clickwheel-app.pages.dev/handy-als-mp3-player")],
+                   ("Handy als MP3-Player nutzen (Deutsch)", "https://clickwheel-app.pages.dev/handy-als-mp3-player"),
+                   ("Put music on your iPhone without iTunes", "https://clickwheel-app.pages.dev/iphone-music-without-itunes"),
+                   ("Musik aufs iPhone ohne iTunes (Deutsch)", "https://clickwheel-app.pages.dev/musik-aufs-iphone-ohne-itunes")],
     "dash-and-slash": [("Play Dash & Slash free in your browser", "https://dash-and-slash-play.pages.dev/")],
     "brain-jog": [("Reaction time test: how fast are you?", "https://felix-helleckes.github.io/humanscore/reaction-time-test.html"),
                   ("Reaktionstest (Deutsch)", "https://felix-helleckes.github.io/humanscore/de/reaktionstest.html"),
