@@ -200,6 +200,8 @@ GUIDES = {
                   ("Memory test: repeat the sequence", "https://felix-helleckes.github.io/humanscore/memory-test.html"),
                   ("Gedächtnistest (Deutsch)", "https://felix-helleckes.github.io/humanscore/de/gedaechtnistest.html")],
     "moto-log": [("Free maintenance check for your motorcycle", "https://motologbuch.netlify.app/check"),
+                 ("How to winterize a motorcycle: 10-step checklist", "https://motologbuch.netlify.app/how-to-winterize-a-motorcycle"),
+                 ("Motorcycle chain maintenance: clean, lube, adjust", "https://motologbuch.netlify.app/motorcycle-chain-maintenance"),
                  ("Motorrad einwintern: Checkliste (Deutsch)", "https://motologbuch.netlify.app/de/motorrad-einwintern"),
                  ("Motorradkette pflegen (Deutsch)", "https://motologbuch.netlify.app/de/motorrad-kette-pflegen"),
                  ("Serviceheft digital führen (Deutsch)", "https://motologbuch.netlify.app/de/serviceheft-digital")],
