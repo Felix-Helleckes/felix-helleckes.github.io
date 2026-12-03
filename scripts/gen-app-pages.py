@@ -201,6 +201,25 @@ FOOT = """<footer><p>Made by <a href="/" rel="author">Felix Helleckes</a>, indie
 AVATAR = "/felix-helleckes.jpg"
 
 
+# Free guides and tools on the app websites, linked from the app pages (internal links help
+# search engines find them).
+GUIDES = {
+    "clickwheel": [("Turn your phone into an MP3 player (no subscription)", "https://clickwheel-app.pages.dev/phone-as-mp3-player"),
+                   ("Handy als MP3-Player nutzen (Deutsch)", "https://clickwheel-app.pages.dev/handy-als-mp3-player")],
+    "dash-and-slash": [("Play Dash & Slash free in your browser", "https://dash-and-slash-play.pages.dev/")],
+    "brain-jog": [("Reaction time test: how fast are you?", "https://felix-helleckes.github.io/humanscore/reaction-time-test.html"),
+                  ("Reaktionstest (Deutsch)", "https://felix-helleckes.github.io/humanscore/de/reaktionstest.html")],
+    "moto-log": [("Free maintenance check for your motorcycle", "https://motologbuch.netlify.app/check"),
+                 ("Motorrad einwintern: Checkliste (Deutsch)", "https://motologbuch.netlify.app/de/motorrad-einwintern"),
+                 ("Motorradkette pflegen (Deutsch)", "https://motologbuch.netlify.app/de/motorrad-kette-pflegen"),
+                 ("Serviceheft digital führen (Deutsch)", "https://motologbuch.netlify.app/de/serviceheft-digital")],
+    "world-clock-live": [("World time zones and time differences", "https://worldclocklive.pages.dev/time/"),
+                         ("New Year countdown in every time zone", "https://worldclocklive.pages.dev/new-year"),
+                         ("Zeitverschiebung Deutschland (Deutsch)", "https://worldclocklive.pages.dev/time/zeitverschiebung-deutschland")],
+    "retrogram": [("ICQ shut down: what happened and what to use now", "https://icq-retrogram.pages.dev/icq-shut-down"),
+                  ("ICQ abgeschaltet (Deutsch)", "https://icq-retrogram.pages.dev/icq-abgeschaltet")],
+}
+
 def e(s):
     return html.escape(s, quote=True)
 
@@ -247,6 +266,8 @@ def app_page(a):
         out.append("<h2>What's new</h2><ul>" + "".join(f"<li><strong>{e(v)}</strong>: {e(t)}</li>" for v, t in a["changelog"]) + "</ul>")
     if a.get("faq"):
         out.append("<h2>Questions</h2>" + "".join(f"<h3>{e(q)}</h3><p>{e(t)}</p>" for q, t in a["faq"]))
+    if GUIDES.get(a["slug"]):
+        out.append("<h2>Free guides and tools</h2><ul>" + "".join(f'<li><a href="{u}">{e(t)}</a></li>' for t, u in GUIDES[a["slug"]]) + "</ul>")
     out.append("<h2>More apps by Felix Helleckes</h2><div class=\"more\">" + "".join(
         f'<a href="/apps/{o["slug"]}/"><img src="{o["icon"]}" alt="" width="40" height="40"><span>{e(o["name"])}</span></a>'
         for o in APPS if o is not a) + "</div>")
