@@ -139,22 +139,6 @@ APPS = [
         "shots": ["https://icq-retrogram.pages.dev/og.png"],
         "portrait": False,
     },
-    {
-        "slug": "eu-compliance-suite", "name": "EU Compliance Suite", "icon": "/projects/eu-compliance-suite.png",
-        "tagline": "Shopify app for the 2026 EU consumer-law duties",
-        "category": "BusinessApplication", "os": "Web",
-        "web": "https://eu-compliance-suite.fly.dev/",
-        "stores": [("Shopify App Store", "https://apps.shopify.com/eu-compliance-suite")],
-        "intro": "The EU Compliance Suite covers three 2026 EU duties for Shopify stores in one app: the withdrawal button, the harmonised legal-guarantee notice and the durability label, in 24 languages.",
-        "story": "The app is built so that a store owner can switch on the new EU requirements without touching theme code.",
-        "features": ["Withdrawal button according to Art. 11a CRD",
-                     "Harmonised legal-guarantee notice",
-                     "Durability label blocks, free forever",
-                     "24 EU languages, no theme code needed"],
-        "shots": ["https://eu-compliance-suite.fly.dev/img/en/screenshot-cover.png",
-                  "https://eu-compliance-suite.fly.dev/img/en/screenshot-form.png"],
-        "portrait": False,
-    },
 ]
 
 CSS = """
@@ -265,7 +249,7 @@ def about_page():
     url = BASE + "/about/"
     title = "About Felix Helleckes – Indie App Developer & Senior QA Engineer from Cologne"
     desc = ("Felix Helleckes is an indie app developer and senior QA automation engineer from Cologne, Germany. "
-            "He builds Clickwheel, Project P.E.T., Dash & Slash, Moto-Log, World Clock Live, Retrogram and the EU Compliance Suite.")
+            "He builds Clickwheel, Project P.E.T., Dash & Slash, Moto-Log, World Clock Live and Retrogram.")
     ld = {"@context": "https://schema.org", "@type": "ProfilePage", "url": url, "mainEntity": {
         "@type": "Person", "@id": PERSON_ID, "name": "Felix Helleckes", "url": BASE + "/",
         "image": BASE + AVATAR, "jobTitle": ["Indie App Developer", "Senior QA Engineer"],
