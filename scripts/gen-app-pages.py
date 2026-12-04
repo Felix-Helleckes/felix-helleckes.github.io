@@ -209,7 +209,9 @@ GUIDES = {
                          ("New Year countdown in every time zone", "https://worldclocklive.pages.dev/new-year"),
                          ("Zeitverschiebung Deutschland (Deutsch)", "https://worldclocklive.pages.dev/time/zeitverschiebung-deutschland")],
     "retrogram": [("ICQ shut down: what happened and what to use now", "https://icq-retrogram.pages.dev/icq-shut-down"),
-                  ("ICQ abgeschaltet (Deutsch)", "https://icq-retrogram.pages.dev/icq-abgeschaltet")],
+                  ("The ICQ uh-oh sound: where it came from", "https://icq-retrogram.pages.dev/icq-uh-oh-sound"),
+                  ("ICQ abgeschaltet (Deutsch)", "https://icq-retrogram.pages.dev/icq-abgeschaltet"),
+                  ("Der ICQ-Ton Uh-oh (Deutsch)", "https://icq-retrogram.pages.dev/icq-uh-oh-ton")],
 }
 
 def e(s):
