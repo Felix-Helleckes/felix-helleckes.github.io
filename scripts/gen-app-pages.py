@@ -91,6 +91,16 @@ APPS = [
                   "https://dash-and-slash.pages.dev/assets/shots/en_03_boss.jpg",
                   "https://dash-and-slash.pages.dev/assets/shots/en_04_parade.jpg"],
         "portrait": True,
+        "faq": [
+            ("Is Dash & Slash free?", "Yes. The game is free on Android and iPhone. Rewarded ads are optional, and a VIP pass is available as a purchase."),
+            ("Can I play without installing anything?", "Yes. A browser version runs at dash-and-slash-play.pages.dev, without the shop and without ads."),
+            ("What is the daily challenge?", "Every day has one date-seeded run with a rotating weapon and one of eight modifiers. Everyone plays the same run, and your streak gives a growing bonus on the first run of the day."),
+            ("Can I challenge a friend?", "Yes. In the browser version the share button creates a link with your score and the daily number. Your friend gets the same run and sees the score to beat."),
+        ],
+        "changelog": [
+            ("Browser version (December 2026)", "Playable in the browser, with a share button and challenge links that start the same daily run for a friend."),
+            ("1.1.0 (November 2026)", "Daily challenge, Ascension levels 1 to 10 unlocked by winning, and an exit safety net that carves a path when the door cannot be reached. The room generator was stress-tested over 48,000 rooms."),
+        ],
     },
     {
         "slug": "brain-jog", "name": "Brain Jog", "icon": "/projects/brain-jog.png",
