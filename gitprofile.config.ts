@@ -78,7 +78,7 @@ const config = {
         {
           title: 'Weekly by Felix — Raid Lockouts & Alts',
           description:
-            'Every character, every lockout, every weekly in one window: Barrow Deeps, Hyjal and Onyxia lockouts with reset timers, the Dire Maul weekly, gold and rested XP across all alts. WoW Forever.',
+            'Every character, every lockout, every weekly in one window: Barrow Deeps, Hyjal and Onyxia lockouts with reset timers, the Dire Maul weekly, gold and rested XP across all alts. WoW Forever, and now Retail too.',
           imageUrl: '/projects/wow-weekly.png',
           link: 'https://www.curseforge.com/wow/addons/weekly-by-felix',
         },
@@ -113,37 +113,72 @@ const config = {
         {
           title: 'HotsNDots by Felix — HoTs & DoTs on Nameplates',
           description:
-            'Track only your own HoTs and DoTs: big countdowns on nameplates, movable timer bars and a row for buffs and debuffs on yourself. A lightweight WeakAuras alternative that works in combat. Retail and WoW Forever.',
+            'Track only your own HoTs and DoTs: big countdowns on nameplates, movable timer bars, a pandemic highlight when refreshing loses nothing, arena bars and a profile per spec. A lightweight WeakAuras alternative that works in combat. Retail and WoW Forever.',
           imageUrl: '/projects/wow-hotsndots.png',
           link: 'https://www.curseforge.com/wow/addons/hotsndots',
         },
         {
           title: 'Quest Tracker Hider by Felix',
           description:
-            'Hides the Blizzard quest and objective tracker for a clean screen, combat-safe and without libraries. Retail and WoW Forever.',
+            'Hides the Blizzard quest and objective tracker for a clean screen: always, only in combat, or everywhere except dungeons and raids. Key binding, combat-safe, no libraries. Retail and WoW Forever.',
           imageUrl: '/projects/wow-questtrackerhider.png',
           link: 'https://www.curseforge.com/wow/addons/quest-tracker-hider',
         },
         {
           title: 'BagBarHider by Felix',
           description:
-            'Hides the bag bar next to the micro menu for a minimal UI, with a minimap toggle. Retail and WoW Forever.',
+            'Hides the bag bar next to the micro menu for a minimal UI, or fades it in on mouseover. Key binding and minimap toggle. Retail and WoW Forever.',
           imageUrl: '/projects/wow-bagbarhider.png',
           link: 'https://www.curseforge.com/wow/addons/bagbarhider',
         },
         {
           title: 'Warbander by Felix — Warband Dashboard',
           description:
-            'Great Vault, Mythic+ keystone, item level, gold and every currency of all your Retail characters in one table, plus one-click Warband currency transfer.',
+            'Great Vault, Mythic+ keystone, raid lockouts, item level, gold and every currency of all your Retail characters in one table, plus one-click Warband currency transfer, a transfer log and warband bank gold.',
           imageUrl: '/projects/wow-warbander.png',
           link: 'https://www.curseforge.com/wow/addons/warbander',
         },
         {
           title: 'VolumeBar by Felix — Volume Slider',
           description:
-            'A small movable volume bar with one-click mute and mouse-wheel control, plus optional music, effects, ambience and dialog sliders. Retail and WoW Forever.',
+            'A small movable volume bar with one-click mute and mouse-wheel control, plus optional music, effects, ambience, dialog and encounter warning sliders and sound in the background. Retail and WoW Forever.',
           imageUrl: '/projects/wow-volumebar.png',
           link: 'https://www.curseforge.com/wow/addons/volumebar',
+        },
+        {
+          title: 'Treasure Map by Felix — Chest & Crate Tracker',
+          description:
+            'Chest, crate and treasure tracker for WoW Forever: about 4,000 Armor Crate, Weapon Crate, Blood of Heroes and chest spawns on the world map and minimap, waypoints to the nearest one, shared with your guild.',
+          imageUrl: '/projects/wow-treasuremap.png',
+          link: 'https://www.curseforge.com/wow/addons/treasure-map-by-felix',
+        },
+        {
+          title: 'Pet Squad by Felix — Rematch Alternative',
+          description:
+            'Pet battle team manager for Retail: imports Rematch team strings with their strategy notes, tamer auto-load, leveling queue, win/loss record per team, revive and bandage.',
+          imageUrl: '/projects/wow-petsquad.png',
+          link: 'https://www.curseforge.com/wow/addons/pet-squad-by-felix-rematch-alternative',
+        },
+        {
+          title: 'Recipe Radar by Felix — Missing Recipes',
+          description:
+            'The recipes every profession of every alt is still missing, by expansion, with where to get them, a source filter and alt-aware recipe tooltips. All 11 languages.',
+          imageUrl: '/projects/wow-reciperadar.png',
+          link: 'https://www.curseforge.com/wow/addons/recipe-radar-by-felix-missing-recipes-where-to-get',
+        },
+        {
+          title: 'Minimap Button Organizer by Felix',
+          description:
+            'Collects all minimap buttons in one window, in the order you drag them, and closes by itself after a few seconds. Retail and WoW Forever.',
+          imageUrl: '/projects/wow-minimapbutton.png',
+          link: 'https://www.curseforge.com/wow/addons/minimap-button-organizer-by-felix',
+        },
+        {
+          title: 'LFG Filter by Felix — Clean Group Finder',
+          description:
+            'Hides service offers, "tank for unwanted" listings and gold sellers in the Group Finder and in chat with your own keyword lists. WoW Forever and Retail.',
+          imageUrl: '/projects/wow-lfgfilter.png',
+          link: 'https://www.curseforge.com/wow/addons/lfg-filter-by-felix',
         },
       ],
     },
