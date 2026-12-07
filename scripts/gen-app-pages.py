@@ -98,6 +98,7 @@ APPS = [
             ("Can I challenge a friend?", "Yes. In the browser version the share button creates a link with your score and the daily number. Your friend gets the same run and sees the score to beat."),
         ],
         "changelog": [
+            ("1.4.0 (December 2026, iPhone)", "Weekly quests, an endless mode after the first win, Zone 4 Prism Vault from Ascension 1, 6 new relics, 2 new synergies, Game Center leaderboards with 19 achievements and cloud save."),
             ("Browser version (December 2026)", "Playable in the browser, with a share button and challenge links that start the same daily run for a friend."),
             ("1.1.0 (November 2026)", "Daily challenge, Ascension levels 1 to 10 unlocked by winning, and an exit safety net that carves a path when the door cannot be reached. The room generator was stress-tested over 48,000 rooms."),
         ],
@@ -192,6 +193,7 @@ FOOT = """<footer><p>Made by <a href="/" rel="author">Felix Helleckes</a>, indie
 <a href="/apps/">All apps</a> · <a href="/about/">About</a> · <a href="https://github.com/Felix-Helleckes" rel="me">GitHub</a> ·
 <a href="https://www.linkedin.com/in/felix-helleckes/" rel="me">LinkedIn</a></p>
 <p><a href="https://zerodox.de/creator/reallifemitfelix/impressum">Impressum</a> · <a href="/datenschutz/">Datenschutz</a></p></footer>"""
+CONSENT = '<script src="/consent-ga.js" data-ga="G-3JBR11V8QH" data-privacy="/datenschutz/" defer></script>'
 AVATAR = "/felix-helleckes.jpg"
 
 
@@ -275,7 +277,7 @@ def app_page(a):
     out.append("<h2>More apps by Felix Helleckes</h2><div class=\"more\">" + "".join(
         f'<a href="/apps/{o["slug"]}/"><img src="{o["icon"]}" alt="" width="40" height="40"><span>{e(o["name"])}</span></a>'
         for o in APPS if o is not a) + "</div>")
-    out.append(FOOT + "</div></body></html>")
+    out.append(FOOT + "</div>" + CONSENT + "\n</body></html>")
     return "\n".join(out)
 
 
@@ -328,7 +330,7 @@ def about_page():
     out.append("<h2>My apps</h2><div class=\"more\">" + "".join(
         f'<a href="/apps/{o["slug"]}/"><img src="{o["icon"]}" alt="" width="40" height="40"><span>{e(o["name"])}</span></a>' for o in APPS) + "</div>")
     out.append(FIND_ME)
-    out.append(FOOT + "</div></body></html>")
+    out.append(FOOT + "</div>" + CONSENT + "\n</body></html>")
     return "\n".join(out)
 
 
