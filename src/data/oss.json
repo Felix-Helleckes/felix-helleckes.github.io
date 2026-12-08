@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-11-25",
+  "updatedAt": "2026-12-08",
   "merged": 39,
-  "open": 37,
+  "open": 40,
   "issues": 7,
   "repos": [
     {
@@ -15,6 +15,12 @@
       "url": "https://github.com/storytold/craft-launcher",
       "merged": 2,
       "open": 4
+    },
+    {
+      "name": "chatty/chatty",
+      "url": "https://github.com/chatty/chatty",
+      "merged": 0,
+      "open": 3
     }
   ],
   "latestMerged": [
