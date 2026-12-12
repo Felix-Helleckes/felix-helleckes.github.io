@@ -121,6 +121,17 @@ APPS = [
                   "https://felix-helleckes.github.io/humanscore/img/s/en-eye.jpg",
                   "https://felix-helleckes.github.io/humanscore/img/s/en-result.jpg"],
         "portrait": True,
+        "faq": [
+            ("Is Brain Jog free?", "Yes. The app is free with ads, shown with your consent where required. Brain Jog Pro is a one-time purchase that removes the ads, lifts the practice limit and unlocks all-time statistics. No subscription, no account."),
+            ("Can I try it without installing anything?", "Yes. The reaction time test, the colour test and the memory test run for free in the browser, in English and German."),
+            ("Does everyone get the same test?", "Yes. The daily test is the same for everyone, so scores out of 1000 can be compared with friends."),
+            ("How do I challenge a friend?", "In the app, share your result as an image card. In the browser tests, share a challenge link: your friend sees the score to beat and, after the test, whether they won."),
+        ],
+        "changelog": [
+            ("1.2.1 (December 2026)", "Share your result as an image card and challenge your friends to beat your score."),
+            ("1.2 (December 2026)", "Brain Jog Pro as a one-time purchase: no ads, no practice limit, all-time statistics. The free version now shows ads, with your consent where required."),
+            ("Web tests (December 2026)", "Reaction time, colour and memory tests as free browser pages, with challenge links that show a friend the score to beat."),
+        ],
     },
     {
         "slug": "moto-log", "name": "Moto-Log", "icon": "/projects/motolog.png",
