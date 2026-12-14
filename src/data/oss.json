@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-13",
+  "updatedAt": "2026-12-14",
   "merged": 39,
-  "open": 38,
+  "open": 36,
   "issues": 7,
   "repos": [
     {
       "name": "storytold/filmcraft",
       "url": "https://github.com/storytold/filmcraft",
       "merged": 37,
-      "open": 31
+      "open": 29
     },
     {
       "name": "storytold/craft-launcher",
