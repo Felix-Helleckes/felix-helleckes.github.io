@@ -340,6 +340,7 @@ def about_page():
                "a retro desktop messenger and an LED world clock. I build mobile apps with Flutter and desktop apps with Electron.</p>")
     out.append("<h2>My apps</h2><div class=\"more\">" + "".join(
         f'<a href="/apps/{o["slug"]}/"><img src="{o["icon"]}" alt="" width="40" height="40"><span>{e(o["name"])}</span></a>' for o in APPS) + "</div>")
+    out.append('<p><a href="/apps/"><strong>All apps by Felix Helleckes</strong></a>: every app with platforms, store links, current versions and my World of Warcraft addons on one page.</p>')
     out.append(FIND_ME)
     out.append(FOOT + "</div>" + CONSENT + "\n</body></html>")
     return "\n".join(out)
