@@ -52,7 +52,7 @@ const config = {
         {
           title: 'Retrogram — ICQ-style Messenger',
           description:
-            'WhatsApp and Telegram in one desktop app wearing the 2003 ICQ 5 interface: a separate chat window per contact, the original uh-oh sound and switchable skins. Electron, free and open source for Windows, macOS and Linux.',
+            'WhatsApp and Telegram in one desktop app wearing the 2003 ICQ 5 interface: a separate chat window per contact, the original uh-oh sound and switchable skins. Electron, free for Windows, macOS and Linux.',
           imageUrl: '/projects/retrogram.png',
           link: 'https://icq-retrogram.pages.dev/',
         },
