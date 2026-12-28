@@ -25,7 +25,9 @@ footer{margin-top:2.5rem;color:var(--muted);font-size:.9rem}@media (max-width:52
 <p><a href="/apps/" id="a">See all apps</a></p>
 <footer><p><a href="https://zerodox.de/creator/reallifemitfelix/impressum">Impressum</a> · <a href="/datenschutz/">Datenschutz</a></p></footer></div>
 <script>
-if ((navigator.language || "").toLowerCase().indexOf("de") === 0) {
+// Brevo sends the form's language along as ?lang=; without it the browser decides.
+var lang = new URLSearchParams(location.search).get("lang") || (navigator.language || "").slice(0, 2).toLowerCase();
+if (lang === "de") {
   document.documentElement.lang = "de";
   document.title = "Du bist dabei – Felix Helleckes";
   document.getElementById("h").textContent = "Du bist dabei!";

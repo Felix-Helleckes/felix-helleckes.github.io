@@ -2,8 +2,6 @@
 <html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>App news by e-mail – Felix Helleckes</title>
 <meta name="description" content="New apps and big updates by indie developer Felix Helleckes, by e-mail. At most twice a month, unsubscribe any time.">
-<!-- Remove this line together with setting FORM_URL below. -->
-<meta name="robots" content="noindex, follow">
 <link rel="canonical" href="https://felix-helleckes.github.io/news/">
 <link rel="icon" href="/favicon.ico">
 <style>
@@ -37,7 +35,7 @@ footer{margin-top:2.5rem;color:var(--muted);font-size:.9rem}@media (max-width:52
 <div class="check"><input type="checkbox" id="OPT_IN" name="OPT_IN" value="1" required aria-describedby="err">
 <label for="OPT_IN" data-t="consent">Yes, Felix Helleckes may e-mail me news about his own apps: new releases and big updates. I can withdraw this at any time with the link in every e-mail.</label></div>
 <div class="trap" aria-hidden="true"><input type="text" name="email_address_check" value="" tabindex="-1" autocomplete="off"></div>
-<input type="hidden" name="locale" id="locale" value="en"><input type="hidden" name="SOURCE" id="SOURCE" value="direct">
+<input type="hidden" name="locale" id="locale" value="en"><input type="hidden" name="html_type" value="simple"><input type="hidden" name="SOURCE" id="SOURCE" value="direct">
 <button class="go" type="submit" id="go" data-t="go">Send me the confirmation mail</button>
 <p class="err" id="err" role="alert" hidden></p>
 <p class="small" id="soon" data-t="soon" hidden>Sign-up is not open yet.</p>
@@ -49,9 +47,13 @@ footer{margin-top:2.5rem;color:var(--muted);font-size:.9rem}@media (max-width:52
 <script>
 (function () {
   "use strict";
-  // The address of the Brevo sign-up form (Brevo > Formulare > Teilen >
-  // Einfaches HTML, the value of action="..."). Empty = sign-up closed.
-  var FORM_URL = "";
+  // The addresses of the two Brevo sign-up forms (Brevo > Formulare > Teilen >
+  // Einfaches HTML, the value of action="..."). Two, because a form knows one
+  // confirmation mail only, and that mail has a language. "" = sign-up closed.
+  var FORM_URL = {
+    en: "https://0c160055.sibforms.com/serve/MUIFAPoPjit-NgwFvRN4ePaPH4r6gETGBu-fsMp7vUiNkft3jmI1ZiJxlrimOcqzk9gqAi-drccNTuB6DSsKzagkX91tWbwQIvQE8rEaLzkfRmy8N4dMSTT1tw_YsEFySdmHm5jK-WkLj9_Xfd-zGbQyCLL4Gh3dOAsvyboA3ImLl3-6SltkTZ7BHgKuS2m1M0Ds20t-eX1QiaF-ww==",
+    de: "https://0c160055.sibforms.com/serve/MUIFAJ92sWCczXI1T_IhifqF36sRSrOiq-ZN8U42RvIR_bl0mTqH1tyca0i-0B_ICN9-hWyOoaBLKur29YtlUe4CRo0oolAHP18wmMdGJhilBT6sLo-J6XcNbaa_GcsYgUrHLYgDXh7VooQXWvVZssvOE8nnBYzUQoZDYR9d7M7QWM16L10qisZMlro_0N8tLBlqnasI84-Rvfhx1A=="
+  };
 
   var DE = {
     title: "App-News per E-Mail – Felix Helleckes",
@@ -72,12 +74,16 @@ footer{margin-top:2.5rem;color:var(--muted);font-size:.9rem}@media (max-width:52
   var $ = function (id) { return document.getElementById(id); };
   var form = $("form"), mail = $("EMAIL"), box = $("OPT_IN"), err = $("err"), T = EN;
 
+  var BREVO = /^https:\/\/[a-z0-9]+\.sibforms\.com\/serve\//;
+  var open = BREVO.test(FORM_URL.en) && BREVO.test(FORM_URL.de);
+
   function show(lang) {
     T = lang === "de" ? DE : EN;
     document.documentElement.lang = lang;
     document.title = T.title;
     for (i = 0; i < nodes.length; i++) nodes[i].innerHTML = T[nodes[i].getAttribute("data-t")];
     $("locale").value = lang;
+    if (open) form.action = FORM_URL[lang];
     $("lang").textContent = lang === "de" ? "English" : "Deutsch";
     $("lang").lang = lang === "de" ? "en" : "de";
     err.hidden = true;
@@ -91,9 +97,7 @@ footer{margin-top:2.5rem;color:var(--muted);font-size:.9rem}@media (max-width:52
   var FROM = ["clickwheel", "project-pet", "dash-and-slash", "brain-jog", "moto-log", "world-clock-live", "retrogram", "apps"];
   if (FROM.indexOf(q.get("from")) >= 0) $("SOURCE").value = q.get("from");
 
-  var open = /^https:\/\/[a-z0-9]+\.sibforms\.com\/serve\//.test(FORM_URL);
-  if (open) form.action = FORM_URL;
-  else { $("go").disabled = true; mail.disabled = true; box.disabled = true; $("soon").hidden = false; }
+  if (!open) { $("go").disabled = true; mail.disabled = true; box.disabled = true; $("soon").hidden = false; }
 
   form.addEventListener("submit", function (e) {
     var bad = !mail.value.trim() || !mail.checkValidity() ? mail : !box.checked ? box : null;
