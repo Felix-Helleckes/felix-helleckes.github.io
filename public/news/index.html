@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>App news by e-mail – Felix Helleckes</title>
+<meta name="description" content="New apps and big updates by indie developer Felix Helleckes, by e-mail. At most twice a month, unsubscribe any time.">
+<!-- Remove this line together with setting FORM_URL below. -->
+<meta name="robots" content="noindex, follow">
+<link rel="canonical" href="https://felix-helleckes.github.io/news/">
+<link rel="icon" href="/favicon.ico">
+<style>
+:root{--bg:#f6f7f9;--card:#fff;--text:#16181d;--muted:#5b6270;--line:#e2e5ea;--field:#8a92a1;--accent:#0a66c2;--on:#fff;--err:#b3261e}
+@media (prefers-color-scheme:dark){:root{--bg:#101216;--card:#181b21;--text:#eceef2;--muted:#a2a9b6;--line:#2a2f38;--field:#6d7686;--accent:#5aa9ff;--on:#0b1420;--err:#ff8f86}}
+*{box-sizing:border-box}[hidden]{display:none!important}body{margin:0;background:var(--bg);color:var(--text);font:16px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif}
+a{color:var(--accent)}.wrap{max-width:620px;margin:0 auto;padding:32px 16px 64px}
+.top{display:flex;justify-content:space-between;gap:12px;align-items:center}.crumbs{font-size:.9rem;color:var(--muted);margin:0}
+.lang{font:inherit;font-size:.9rem;background:none;border:0;color:var(--accent);text-decoration:underline;cursor:pointer;padding:8px 0}
+h1{font-size:2rem;line-height:1.2;margin:1.2rem 0 .6rem}.icons{display:flex;flex-wrap:wrap;gap:10px;margin:18px 0 24px}.icons img{width:48px;height:48px;border-radius:12px}
+form{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px}
+label.f{display:block;font-weight:600;margin-bottom:6px}
+input[type=email]{width:100%;font:inherit;padding:11px 12px;border:1px solid var(--field);border-radius:10px;background:var(--bg);color:var(--text)}
+.check{display:flex;gap:10px;align-items:flex-start;margin:16px 0}.check input{width:20px;height:20px;margin:3px 0 0;flex:none}
+button.go{font:inherit;font-weight:600;width:100%;padding:12px 16px;border-radius:10px;border:0;background:var(--accent);color:var(--on);cursor:pointer}
+button.go[disabled]{opacity:.5;cursor:default}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.err{color:var(--err);margin:10px 0 0}.small{color:var(--muted);font-size:.9rem;margin:14px 0 0}
+.trap{position:absolute;left:-9999px}
+footer{margin-top:2.5rem;color:var(--muted);font-size:.9rem}@media (max-width:520px){h1{font-size:1.6rem}}
+</style></head><body><div class="wrap">
+<div class="top"><p class="crumbs"><a href="/">Felix Helleckes</a> › <a href="/apps/">Apps</a> › <span data-t="crumb">News</span></p>
+<button class="lang" type="button" id="lang" lang="de">Deutsch</button></div>
+<h1 data-t="h1">New apps and big updates, by e-mail</h1>
+<p data-t="lead">I'm Felix, and I build these apps on my own. If you like, I'll write to you when a new one comes out or an existing one gets a big update. At most twice a month.</p>
+<div class="icons"><img src="/projects/clickwheel.png" alt="Clickwheel" title="Clickwheel" width="48" height="48"><img src="/projects/megaman-pet.png" alt="Project P.E.T." title="Project P.E.T." width="48" height="48"><img src="/projects/dash-and-slash.png" alt="Dash &amp; Slash" title="Dash &amp; Slash" width="48" height="48"><img src="/projects/brain-jog.png" alt="Brain Jog" title="Brain Jog" width="48" height="48"><img src="/projects/motolog.png" alt="Moto-Log" title="Moto-Log" width="48" height="48"><img src="/projects/worldclocklive.png" alt="World Clock Live" title="World Clock Live" width="48" height="48"><img src="/projects/retrogram.png" alt="Retrogram" title="Retrogram" width="48" height="48"></div>
+
+<form id="form" method="post" novalidate>
+<label class="f" for="EMAIL" data-t="email">Your e-mail address</label>
+<input type="email" id="EMAIL" name="EMAIL" autocomplete="email" required aria-describedby="err">
+<div class="check"><input type="checkbox" id="OPT_IN" name="OPT_IN" value="1" required aria-describedby="err">
+<label for="OPT_IN" data-t="consent">Yes, Felix Helleckes may e-mail me news about his own apps: new releases and big updates. I can withdraw this at any time with the link in every e-mail.</label></div>
+<div class="trap" aria-hidden="true"><input type="text" name="email_address_check" value="" tabindex="-1" autocomplete="off"></div>
+<input type="hidden" name="locale" id="locale" value="en"><input type="hidden" name="SOURCE" id="SOURCE" value="direct">
+<button class="go" type="submit" id="go" data-t="go">Send me the confirmation mail</button>
+<p class="err" id="err" role="alert" hidden></p>
+<p class="small" id="soon" data-t="soon" hidden>Sign-up is not open yet.</p>
+<p class="small" data-t="how">You first get a mail with a confirmation link. Only after that click are you on the list. The mails are sent by Brevo (Brevo GmbH, Berlin), details in the <a href="/datenschutz/#english">privacy policy</a>.</p>
+</form>
+
+<footer><p><a href="/apps/" data-t="all">All apps</a> · <a href="/about/">About</a></p>
+<p><a href="https://zerodox.de/creator/reallifemitfelix/impressum">Impressum</a> · <a href="/datenschutz/">Datenschutz</a></p></footer></div>
+<script>
+(function () {
+  "use strict";
+  // The address of the Brevo sign-up form (Brevo > Formulare > Teilen >
+  // Einfaches HTML, the value of action="..."). Empty = sign-up closed.
+  var FORM_URL = "";
+
+  var DE = {
+    title: "App-News per E-Mail – Felix Helleckes",
+    crumb: "News", h1: "Neue Apps und große Updates per E-Mail",
+    lead: "Ich bin Felix und baue diese Apps allein. Wenn du magst, schreibe ich dir, wenn eine neue erscheint oder eine bestehende ein großes Update bekommt. Höchstens zweimal im Monat.",
+    email: "Deine E-Mail-Adresse",
+    consent: "Ja, Felix Helleckes darf mir Neuigkeiten zu seinen eigenen Apps per E-Mail schicken: neue Apps und große Updates. Das kann ich jederzeit über den Link in jeder E-Mail widerrufen.",
+    go: "Bestätigungsmail schicken", soon: "Die Anmeldung ist noch nicht geöffnet.",
+    how: "Du bekommst zuerst eine Mail mit einem Bestätigungslink. Erst nach diesem Klick stehst du auf der Liste. Die Mails verschickt Brevo (Brevo GmbH, Berlin), Details in der <a href=\"/datenschutz/#news\">Datenschutzerklärung</a>.",
+    all: "Alle Apps", badMail: "Bitte gib eine gültige E-Mail-Adresse ein.",
+    noConsent: "Bitte setze das Häkchen, sonst darf ich dir nicht schreiben."
+  };
+  var EN = { title: document.title, badMail: "Please enter a valid e-mail address.",
+             noConsent: "Please tick the box, otherwise I may not write to you." };
+  var nodes = document.querySelectorAll("[data-t]"), i;
+  for (i = 0; i < nodes.length; i++) EN[nodes[i].getAttribute("data-t")] = nodes[i].innerHTML;
+
+  var $ = function (id) { return document.getElementById(id); };
+  var form = $("form"), mail = $("EMAIL"), box = $("OPT_IN"), err = $("err"), T = EN;
+
+  function show(lang) {
+    T = lang === "de" ? DE : EN;
+    document.documentElement.lang = lang;
+    document.title = T.title;
+    for (i = 0; i < nodes.length; i++) nodes[i].innerHTML = T[nodes[i].getAttribute("data-t")];
+    $("locale").value = lang;
+    $("lang").textContent = lang === "de" ? "English" : "Deutsch";
+    $("lang").lang = lang === "de" ? "en" : "de";
+    err.hidden = true;
+  }
+  var q = new URLSearchParams(location.search);
+  var want = q.get("lang") || (navigator.language || "").slice(0, 2).toLowerCase();
+  show(want === "de" ? "de" : "en");
+  $("lang").onclick = function () { show(document.documentElement.lang === "de" ? "en" : "de"); };
+
+  // Which app page sent the visitor. Only known names, nothing free-form.
+  var FROM = ["clickwheel", "project-pet", "dash-and-slash", "brain-jog", "moto-log", "world-clock-live", "retrogram", "apps"];
+  if (FROM.indexOf(q.get("from")) >= 0) $("SOURCE").value = q.get("from");
+
+  var open = /^https:\/\/[a-z0-9]+\.sibforms\.com\/serve\//.test(FORM_URL);
+  if (open) form.action = FORM_URL;
+  else { $("go").disabled = true; mail.disabled = true; box.disabled = true; $("soon").hidden = false; }
+
+  form.addEventListener("submit", function (e) {
+    var bad = !mail.value.trim() || !mail.checkValidity() ? mail : !box.checked ? box : null;
+    if (!open || bad) e.preventDefault();
+    if (bad) { err.textContent = bad === mail ? T.badMail : T.noConsent; err.hidden = false; bad.focus(); }
+  });
+})();
+</script>
+<script src="/consent-ga.js" data-ga="G-3JBR11V8QH" data-privacy="/datenschutz/" defer></script>
+</body></html>

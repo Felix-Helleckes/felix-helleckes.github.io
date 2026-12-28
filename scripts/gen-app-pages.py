@@ -201,7 +201,7 @@ h2{font-size:1.3rem;margin:2rem 0 .5rem}h3{font-size:1.05rem;margin:1.2rem 0 .2r
 """
 
 FOOT = """<footer><p>Made by <a href="/" rel="author">Felix Helleckes</a>, indie app developer from Cologne ·
-<a href="/apps/">All apps</a> · <a href="/about/">About</a> · <a href="https://github.com/Felix-Helleckes" rel="me">GitHub</a> ·
+<a href="/apps/">All apps</a> · <a href="/news/">App news by e-mail</a> · <a href="/about/">About</a> · <a href="https://github.com/Felix-Helleckes" rel="me">GitHub</a> ·
 <a href="https://www.linkedin.com/in/felix-helleckes/" rel="me">LinkedIn</a></p>
 <p><a href="https://zerodox.de/creator/reallifemitfelix/impressum">Impressum</a> · <a href="/datenschutz/">Datenschutz</a></p></footer>"""
 CONSENT = '<script src="/consent-ga.js" data-ga="G-3JBR11V8QH" data-privacy="/datenschutz/" defer></script>'
@@ -288,7 +288,7 @@ def app_page(a):
     out.append("<h2>More apps by Felix Helleckes</h2><div class=\"more\">" + "".join(
         f'<a href="/apps/{o["slug"]}/"><img src="{o["icon"]}" alt="" width="40" height="40"><span>{e(o["name"])}</span></a>'
         for o in APPS if o is not a) + "</div>")
-    out.append(FOOT + "</div>" + CONSENT + "\n</body></html>")
+    out.append(FOOT.replace("/news/", "/news/?from=" + a["slug"]) + "</div>" + CONSENT + "\n</body></html>")
     return "\n".join(out)
 
 
