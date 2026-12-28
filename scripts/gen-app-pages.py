@@ -66,7 +66,7 @@ APPS = [
             ("Is it an official game?", "No. Project P.E.T. is a fan-made game by an independent developer and is not affiliated with any publisher."),
         ],
         "changelog": [
-            ("2.10.40 (November 2026)", "The current version on the App Store."),
+            ("2.12.1 (December 2026)", "Roulette Cup: one tournament a day against real players, where a wheel gives both sides the same rule and chips before every round. A weekend tournament every Saturday, and friends can help rearrange your home if you allow it."),
             ("2.10.39", "Winter in the Square: snowfall, presents and a snowball fight with visible snowballs, a target ring and big splashes."),
             ("2.10.38", "The Square at Christmas: a tree that grows in seven stages and an advent wreath. On desktop, Ctrl opens the chip selection or fires the next chip."),
         ],
