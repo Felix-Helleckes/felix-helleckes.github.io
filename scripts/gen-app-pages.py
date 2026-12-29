@@ -181,6 +181,33 @@ APPS = [
         "shots": ["https://icq-retrogram.pages.dev/og.png"],
         "portrait": False,
     },
+    {
+        "slug": "broker-blitz", "name": "Broker Blitz", "icon": "/projects/broker-blitz.png",
+        "tagline": "Stock market card game for 1 to 6 players",
+        "category": "GameApplication", "os": "Android",
+        "web": "https://broker-blitz.pages.dev/",
+        "stores": [("Google Play", "https://play.google.com/store/apps/details?id=com.helleckes.brokerblitz")],
+        "intro": "Broker Blitz is a stock market card game for 1 to 6 players: four stocks, one price board and cards that send prices up or through the floor. Play alone, with friends or against everyone in the daily market. It is free, with no ads and no purchases.",
+        "story": "Stock exchange board games used to sit on the kitchen table. Broker Blitz brings that kind of game to the phone, newly designed with its own companies, cards and artwork, and short enough for a coffee break. You play with play money only: it does not offer trading in real securities and is not investment advice.",
+        "features": ["Quick games against computer opponents in three strengths, even offline",
+                     "Online with friends: open a room and send the link or the five-character code",
+                     "Against real players with a rating and a leaderboard",
+                     "Together on one phone, passed around the table",
+                     "Daily market: the same cards for everyone, every day",
+                     "Blitz takes about five minutes, the classic game about a quarter of an hour",
+                     "In 22 languages; no ads, no in-app purchases, no account"],
+        "shots": ["https://felix-helleckes.github.io/apps/broker-blitz/cards.jpg", "https://felix-helleckes.github.io/apps/broker-blitz/buy.jpg", "https://felix-helleckes.github.io/apps/broker-blitz/daily.jpg"],
+        "portrait": True,
+        "faq": [
+            ("Is Broker Blitz free?", "Yes. There are no ads and no purchases. You only play with play money."),
+            ("Is there an iPhone version?", "It is coming soon. Until then, Broker Blitz is available for Android on Google Play."),
+            ("How many people can play?", "One to six. The computer takes the empty seats."),
+            ("How does a turn work?", "Buy or sell shares, play one card that lifts one price and lowers others, then trade once more. Above 250 shareholders are paid the surplus, below 10 the stock crashes. Whoever is richest after the last card wins."),
+        ],
+        "changelog": [
+            ("1.0.1 (December 2026)", "You can now sell all your shares after playing your card, even the ones you bought this turn."),
+        ],
+    },
 ]
 
 CSS = """
@@ -214,7 +241,9 @@ GUIDES = {
     "clickwheel": [("Turn your phone into an MP3 player (no subscription)", "https://clickwheel-app.pages.dev/phone-as-mp3-player"),
                    ("Handy als MP3-Player nutzen (Deutsch)", "https://clickwheel-app.pages.dev/handy-als-mp3-player"),
                    ("Put music on your iPhone without iTunes", "https://clickwheel-app.pages.dev/iphone-music-without-itunes"),
-                   ("Musik aufs iPhone ohne iTunes (Deutsch)", "https://clickwheel-app.pages.dev/musik-aufs-iphone-ohne-itunes")],
+                   ("Musik aufs iPhone ohne iTunes (Deutsch)", "https://clickwheel-app.pages.dev/musik-aufs-iphone-ohne-itunes"),
+                   ("How to play FLAC on iPhone", "https://clickwheel-app.pages.dev/play-flac-on-iphone"),
+                   ("FLAC auf dem iPhone abspielen (Deutsch)", "https://clickwheel-app.pages.dev/flac-auf-dem-iphone-abspielen")],
     "dash-and-slash": [("Play Dash & Slash free in your browser", "https://dash-and-slash-play.pages.dev/")],
     "brain-jog": [("Reaction time test: how fast are you?", "https://felix-helleckes.github.io/humanscore/reaction-time-test.html"),
                   ("Reaktionstest (Deutsch)", "https://felix-helleckes.github.io/humanscore/de/reaktionstest.html"),
@@ -323,7 +352,7 @@ def about_page():
     url = BASE + "/about/"
     title = "About Felix Helleckes – Indie App Developer & Senior QA Engineer from Cologne"
     desc = ("Felix Helleckes is an indie app developer and senior QA automation engineer from Cologne, Germany. "
-            "He builds Clickwheel, Project P.E.T., Dash & Slash, Moto-Log, World Clock Live and Retrogram.")
+            "He builds Clickwheel, Project P.E.T., Dash & Slash, Moto-Log, World Clock Live, Retrogram and Broker Blitz.")
     ld = {"@context": "https://schema.org", "@type": "ProfilePage", "url": url, "mainEntity": {
         "@type": "Person", "@id": PERSON_ID, "name": "Felix Helleckes", "url": BASE + "/",
         "image": BASE + AVATAR, "jobTitle": ["Indie App Developer", "Senior QA Engineer"],

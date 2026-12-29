@@ -27,7 +27,7 @@ footer{margin-top:2.5rem;color:var(--muted);font-size:.9rem}@media (max-width:52
 <button class="lang" type="button" id="lang" lang="de">Deutsch</button></div>
 <h1 data-t="h1">New apps and big updates, by e-mail</h1>
 <p data-t="lead">I'm Felix, and I build these apps on my own. If you like, I'll write to you when a new one comes out or an existing one gets a big update. At most twice a month.</p>
-<div class="icons"><img src="/projects/clickwheel.png" alt="Clickwheel" title="Clickwheel" width="48" height="48"><img src="/projects/megaman-pet.png" alt="Project P.E.T." title="Project P.E.T." width="48" height="48"><img src="/projects/dash-and-slash.png" alt="Dash &amp; Slash" title="Dash &amp; Slash" width="48" height="48"><img src="/projects/brain-jog.png" alt="Brain Jog" title="Brain Jog" width="48" height="48"><img src="/projects/motolog.png" alt="Moto-Log" title="Moto-Log" width="48" height="48"><img src="/projects/worldclocklive.png" alt="World Clock Live" title="World Clock Live" width="48" height="48"><img src="/projects/retrogram.png" alt="Retrogram" title="Retrogram" width="48" height="48"></div>
+<div class="icons"><img src="/projects/clickwheel.png" alt="Clickwheel" title="Clickwheel" width="48" height="48"><img src="/projects/megaman-pet.png" alt="Project P.E.T." title="Project P.E.T." width="48" height="48"><img src="/projects/dash-and-slash.png" alt="Dash &amp; Slash" title="Dash &amp; Slash" width="48" height="48"><img src="/projects/brain-jog.png" alt="Brain Jog" title="Brain Jog" width="48" height="48"><img src="/projects/motolog.png" alt="Moto-Log" title="Moto-Log" width="48" height="48"><img src="/projects/worldclocklive.png" alt="World Clock Live" title="World Clock Live" width="48" height="48"><img src="/projects/retrogram.png" alt="Retrogram" title="Retrogram" width="48" height="48"><img src="/projects/broker-blitz.png" alt="Broker Blitz" title="Broker Blitz" width="48" height="48"></div>
 
 <form id="form" method="post" novalidate>
 <label class="f" for="EMAIL" data-t="email">Your e-mail address</label>
@@ -94,7 +94,7 @@ footer{margin-top:2.5rem;color:var(--muted);font-size:.9rem}@media (max-width:52
   $("lang").onclick = function () { show(document.documentElement.lang === "de" ? "en" : "de"); };
 
   // Which app page sent the visitor. Only known names, nothing free-form.
-  var FROM = ["clickwheel", "project-pet", "dash-and-slash", "brain-jog", "moto-log", "world-clock-live", "retrogram", "apps"];
+  var FROM = ["clickwheel", "project-pet", "dash-and-slash", "brain-jog", "moto-log", "world-clock-live", "retrogram", "broker-blitz", "apps"];
   if (FROM.indexOf(q.get("from")) >= 0) $("SOURCE").value = q.get("from");
 
   if (!open) { $("go").disabled = true; mail.disabled = true; box.disabled = true; $("soon").hidden = false; }
