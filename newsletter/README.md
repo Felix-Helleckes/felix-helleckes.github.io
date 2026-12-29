@@ -17,12 +17,16 @@ Freigeschaltet am 28.12.2026. Seite: `/news/` (`public/news/index.html`).
 - **Einwilligungstext:** steht wortgleich auf der Seite und im Brevo-Formular. Wer ihn
   ändert, ändert beide.
 
+## Erledigt
+
+- **Probe:** beide Formulare echt durchgespielt (DE am 28.12.2026, EN am 29.12.2026):
+  Mail, Klick, Eintrag samt `SOURCE`, wieder ausgetragen.
+- **Links auf den App-Websites:** `https://felix-helleckes.github.io/news/?from=<app>`
+  bei Clickwheel, Moto-Log, World Clock Live, Dash & Slash und Brain Jog. Retrogram
+  vorerst nicht (Entscheidung 29.12.2026).
+
 ## Noch offen
 
-- **Probe:** einmal selbst anmelden, Mail und Klick prüfen, wieder abmelden.
-- **Links auf den App-Websites:** `https://felix-helleckes.github.io/news/?from=<app>`
-  mit `clickwheel`, `project-pet`, `dash-and-slash`, `brain-jog`, `moto-log`,
-  `world-clock-live` oder `retrogram`.
 - **Kein Captcha:** Die Seite hat nur ein Fallenfeld. Kommen Spam-Anmeldungen, in Brevo
   ein Captcha einschalten (braucht eigene Schlüssel und einen Satz im Datenschutz).
 
