@@ -24,7 +24,7 @@ const config = {
         {
           title: 'Moto-Log — Motorcycle Logbook',
           description:
-            'A 100% offline service logbook for motorcycles: maintenance entries, service intervals and running costs per bike. Free on iOS and Android, no account and no trackers. Built with Flutter, localised in five languages (DE/EN/NL/IT/FR).',
+            'A 100% offline service logbook for motorcycles: maintenance entries, service intervals and running costs per bike. Free on iOS and Android, no account and no trackers. Built with Flutter, localised in 32 languages.',
           imageUrl: '/projects/motolog.png',
           link: 'https://motologbuch.netlify.app/',
         },

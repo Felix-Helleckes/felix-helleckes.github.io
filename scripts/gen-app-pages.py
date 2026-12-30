@@ -146,7 +146,7 @@ APPS = [
                      "Service intervals with reminders",
                      "Running costs per bike at a glance",
                      "No account, no trackers, data stays on your phone",
-                     "Available in five languages"],
+                     "Available in 32 languages"],
         "shots": ["https://motologbuch.netlify.app/og-image.png"],
         "portrait": False,
     },
