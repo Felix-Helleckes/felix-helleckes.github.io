@@ -257,6 +257,8 @@ GUIDES = {
                  ("Motorrad einwintern: Checkliste (Deutsch)", "https://motologbuch.netlify.app/de/motorrad-einwintern"),
                  ("Motorradkette pflegen (Deutsch)", "https://motologbuch.netlify.app/de/motorrad-kette-pflegen"),
                  ("Serviceheft digital führen (Deutsch)", "https://motologbuch.netlify.app/de/serviceheft-digital")],
+    "broker-blitz": [("A stock market game with kids: what they learn from it", "https://broker-blitz.pages.dev/stock-market-game-with-kids"),
+                     ("Börsenspiel mit Kindern: was sie dabei lernen (Deutsch)", "https://broker-blitz.pages.dev/de/boersenspiel-mit-kindern")],
     "world-clock-live": [("World time zones and time differences", "https://worldclocklive.pages.dev/time/"),
                          ("New Year countdown in every time zone", "https://worldclocklive.pages.dev/new-year"),
                          ("Zeitverschiebung Deutschland (Deutsch)", "https://worldclocklive.pages.dev/time/zeitverschiebung-deutschland")],
