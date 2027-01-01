@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-31",
-  "merged": 39,
-  "open": 49,
+  "updatedAt": "2027-01-01",
+  "merged": 40,
+  "open": 48,
   "issues": 7,
   "repos": [
     {
@@ -19,8 +19,8 @@
     {
       "name": "storytold/craft-libs",
       "url": "https://github.com/storytold/craft-libs",
-      "merged": 0,
-      "open": 19
+      "merged": 1,
+      "open": 18
     },
     {
       "name": "chatty/chatty",
@@ -30,6 +30,12 @@
     }
   ],
   "latestMerged": [
+    {
+      "title": "craft-ui-contract: Left and Right move the caret in a single-line field that keeps Tab (#3163)",
+      "url": "https://github.com/storytold/craft-libs/pull/13143",
+      "repo": "storytold/craft-libs",
+      "mergedAt": "2026-12-31T16:37:52Z"
+    },
     {
       "title": "Add a hex field to colour parameters in Effect Controls",
       "url": "https://github.com/storytold/filmcraft/pull/2359",
@@ -53,12 +59,6 @@
       "url": "https://github.com/storytold/filmcraft/pull/2386",
       "repo": "storytold/filmcraft",
       "mergedAt": "2026-10-31T05:56:57Z"
-    },
-    {
-      "title": "#2749: Export starts on Source In/Out when the sequence has In/Out marks",
-      "url": "https://github.com/storytold/filmcraft/pull/2768",
-      "repo": "storytold/filmcraft",
-      "mergedAt": "2026-10-31T05:56:56Z"
     }
   ]
 }
