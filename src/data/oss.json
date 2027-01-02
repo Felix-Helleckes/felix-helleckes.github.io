@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2027-01-01",
-  "merged": 40,
-  "open": 48,
+  "updatedAt": "2027-01-02",
+  "merged": 41,
+  "open": 47,
   "issues": 7,
   "repos": [
     {
@@ -13,8 +13,8 @@
     {
       "name": "storytold/craft-launcher",
       "url": "https://github.com/storytold/craft-launcher",
-      "merged": 2,
-      "open": 3
+      "merged": 3,
+      "open": 2
     },
     {
       "name": "storytold/craft-libs",
@@ -30,6 +30,12 @@
     }
   ],
   "latestMerged": [
+    {
+      "title": "Don't offer Resume for a download that never connected",
+      "url": "https://github.com/storytold/craft-launcher/pull/590",
+      "repo": "storytold/craft-launcher",
+      "mergedAt": "2027-01-02T11:26:13Z"
+    },
     {
       "title": "craft-ui-contract: Left and Right move the caret in a single-line field that keeps Tab (#3163)",
       "url": "https://github.com/storytold/craft-libs/pull/13143",
@@ -51,12 +57,6 @@
     {
       "title": "#1878: list fonts activated through Adobe Fonts",
       "url": "https://github.com/storytold/filmcraft/pull/2389",
-      "repo": "storytold/filmcraft",
-      "mergedAt": "2026-10-31T05:56:57Z"
-    },
-    {
-      "title": "#2375: the NVENC SDR sample entry test expects the BT.709 colr since #2142",
-      "url": "https://github.com/storytold/filmcraft/pull/2386",
       "repo": "storytold/filmcraft",
       "mergedAt": "2026-10-31T05:56:57Z"
     }
